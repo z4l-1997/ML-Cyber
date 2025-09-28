@@ -2,6 +2,8 @@
 
 là một ví dụ kinh điển trong **Machine Learning nhập môn**, thường dùng để minh họa cách mô hình học dự đoán.
 
+## https://colab.research.google.com/drive/1MbMA9PtMw00XzHZEyYHL7gAk80TzdA2r
+
 ## 🔎 Bài toán Student Score là gì?
 
 - **Mục tiêu**: dự đoán điểm thi (Exam Score) của sinh viên dựa trên số giờ học (Hours Studied).
